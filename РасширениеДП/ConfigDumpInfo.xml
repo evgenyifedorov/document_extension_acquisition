@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="Catalog.Номенклатура" id="8b38d8b9-858e-4edf-9b38-1f34c11bd320" configVersion="9a805007b2960545d7c5fa559b9b0a3b7bb48c81"/>
+		<Metadata name="Catalog.СерииНоменклатуры" id="af892892-3263-462a-b041-7cbe079bf97f" configVersion="3ff1968346cdf4c11c1a1b68e31df288ff14b90a"/>
+		<Metadata name="CommonModule.Расш1_ОбщийМодульДокументПриобретение" id="6c493985-5309-4de4-95e1-333fe47a9278" configVersion="019184f5585bbaec5f7cb7450c01b38c4b54aab9"/>
+		<Metadata name="CommonModule.Расш1_ОбщийМодульДокументПриобретение.Module" id="6c493985-5309-4de4-95e1-333fe47a9278.0" configVersion="6ecbb681deb4439587fd3edd6688413a6bed277f"/>
+		<Metadata name="CommonPicture.ЗаполнитьПоШаблону" id="81b3a2c5-5934-4723-ab33-a7333aad3a33" configVersion="086fba56a7210997945d301d3e165a0fe9996b4a"/>
+		<Metadata name="CommonPicture.ЗаполнитьФорму" id="5f916768-b872-4aa4-881e-ef1f1f5286d9" configVersion="ccdc16a1946085601c6ba996b0ac8f87c96f2216"/>
+		<Metadata name="CommonPicture.КоллекцияПиктограммыТренда" id="8e9da66e-c70e-4259-aff1-f8d76fe16037" configVersion="84bfe22f19cb0dad15141cd6a32d9b2e8c0abcef"/>
+		<Metadata name="CommonPicture.Отчеты" id="991b3891-3d94-478f-93cb-7b68383e5a9f" configVersion="2a97e2c7d72a6687b55545459d38ec24247cfa83"/>
+		<Metadata name="CommonPicture.ПревышениеЗаказа" id="be69347f-9fef-43c8-a31f-647b94833ee2" configVersion="9c7e6405619d6a40b7e845d83a3319c30646d9b6"/>
+		<Metadata name="CommonPicture.СерииНоменклатурыКолонкаСтатусов" id="3ccbae5d-f25e-4afd-9157-5223c48bb6a9" configVersion="ce9a7f35bfe04b0448de9cf4f7b1b9c99ea18d7b"/>
+		<Metadata name="CommonPicture.СостоянияСтрок" id="98edc00f-6e4f-45da-be5d-6e09d83d372a" configVersion="6187641be30c7bd2151a20d284b08904dc450111"/>
+		<Metadata name="CommonPicture.СтатусыУказанияСерий" id="18252575-e9df-4e6f-ab86-b5235c0a8a28" configVersion="91c476b1b683d67ed341bff9c7d085754d2c2014"/>
+		<Metadata name="Configuration.Расш_ДокументПриобретениеТоваровУслуг" id="c3fc6dcc-4c3c-454d-b103-81b51e2a9c53" configVersion="021607f6bc1c39548447fcde98996188ab349ff7"/>
+		<Metadata name="Document.ПриобретениеТоваровУслуг" id="d49b5b14-4a43-425d-9974-80ca78cd13e5" configVersion="9c9628d628cc965fc3a4648d8b4f3c56c958f09a">
+			<Metadata name="Document.ПриобретениеТоваровУслуг.TabularSection.Серии" id="0c17d6f2-7ff6-41e7-9022-2b383369e217"/>
+			<Metadata name="Document.ПриобретениеТоваровУслуг.TabularSection.Серии.Attribute.Номенклатура" id="2515f4ef-da24-419d-bcb6-f9c0e564aa4d"/>
+			<Metadata name="Document.ПриобретениеТоваровУслуг.TabularSection.Серии.Attribute.Серия" id="bb4ed2dc-4471-4ffd-afeb-e4886f0cb45b"/>
+		</Metadata>
+		<Metadata name="Document.ПриобретениеТоваровУслуг.Form.ФормаДокумента" id="2f5833be-5718-442a-b3de-511ffc58e3bf" configVersion="3d5351d5e9d1ff0eddce1822fb9ea23624e1ab77"/>
+		<Metadata name="Document.ПриобретениеТоваровУслуг.Form.ФормаДокумента.Form" id="2f5833be-5718-442a-b3de-511ffc58e3bf.0" configVersion="0c0a06fe40820b0719e320d407faeb12f44eb1bf"/>
+		<Metadata name="Enum.СпособыДоставки" id="230ece10-91d1-4812-8795-d53baf01eef1" configVersion="78461716da51df2fde44eb94a5173644d3a2a7cb">
+			<Metadata name="Enum.СпособыДоставки.EnumValue.СиламиПоставщикаДоНашегоСклада" id="43324924-5821-4672-be30-77dcbeb71755"/>
+			<Metadata name="Enum.СпособыДоставки.EnumValue.НашимиСиламиСАдресаОтправителя" id="799dcf98-d631-4531-9c3a-341443f6c4ec"/>
+			<Metadata name="Enum.СпособыДоставки.EnumValue.СиламиПеревозчикаДоПунктаПередачи" id="a4e0ee87-7016-42c1-a6f8-77b766c35f09"/>
+			<Metadata name="Enum.СпособыДоставки.EnumValue.ОтОтправителяОпределяетСлужбаДоставки" id="b8a308e0-8cba-4fe0-996f-296b0ac8162c"/>
+			<Metadata name="Enum.СпособыДоставки.EnumValue.СиламиПеревозчикаДоНашегоСклада" id="d8f931ef-d40c-4c67-ba08-1a3f5cecd14b"/>
+		</Metadata>
+		<Metadata name="Enum.СтатусыДоговоровКонтрагентов" id="b7c81a1f-8e77-44d5-9d22-ca9d982988dd" configVersion="5653f6ab0359ee0282496dfe7e6dd8f6dbfd301d">
+			<Metadata name="Enum.СтатусыДоговоровКонтрагентов.EnumValue.Действует" id="fe5616e0-fb5b-4d9f-a44b-79e667367b35"/>
+		</Metadata>
+		<Metadata name="Enum.ХозяйственныеОперации" id="52a5e136-b5c7-4bd3-be01-f9b2afa1244a" configVersion="9deebb6d01280133af0c1c290c67f02b237a5607">
+			<Metadata name="Enum.ХозяйственныеОперации.EnumValue.ЗакупкаЧерезПодотчетноеЛицо" id="891e2c40-c4b6-4462-861f-8e95fc0fad99"/>
+			<Metadata name="Enum.ХозяйственныеОперации.EnumValue.ПриемНаКомиссию" id="94bced9c-d325-469d-bdd0-4f4ec19fb51e"/>
+			<Metadata name="Enum.ХозяйственныеОперации.EnumValue.ЗакупкаУПоставщика" id="c739c9ce-92d9-4818-917b-c88b3392a649"/>
+			<Metadata name="Enum.ХозяйственныеОперации.EnumValue.ЗакупкаПоИмпорту" id="e91e30a5-ea89-4856-98d3-bfc8013f0356"/>
+			<Metadata name="Enum.ХозяйственныеОперации.EnumValue.ЗакупкаВСтранахЕАЭС" id="f86f5d3c-e4cc-4067-b1e3-919f750fe77a"/>
+			<Metadata name="Enum.ХозяйственныеОперации.EnumValue.ЗакупкаУПоставщикаРеглУчет" id="fc91c976-05f9-4557-beee-5f90cb283bfd"/>
+		</Metadata>
+		<Metadata name="Language.Русский" id="c63ecc85-014c-4157-955e-1b4a6adc074b" configVersion="071b28e699f8ae9de76c96e4de015fce0e2a562a"/>
+		<Metadata name="Role.Расш_ОсновнаяРоль" id="4ef36367-cca4-4322-8d8d-97b2c4553c00" configVersion="cfbea6ddba1330865cdfc3791136fc73781227f3"/>
+		<Metadata name="StyleItem.ИтогиФон" id="a97d94ab-0b6e-4710-b136-9d88abb615b9" configVersion="34ed46eff8621026f18ef8483b874c624b3f0d1f"/>
+		<Metadata name="StyleItem.ЦветТекстаПредупреждение" id="1265f897-fdfa-4614-a139-0101b7063a84" configVersion="fcb2102f5aaa75dd6524ee1e5b9d801d653f17ba"/>
+		<Metadata name="StyleItem.ЦветФонаВыделения" id="6d57bb4e-0d22-415c-ba01-7e0e24872bed" configVersion="4c498ef4e12ee61d127eaee7cdb7e8c037b1222e"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
